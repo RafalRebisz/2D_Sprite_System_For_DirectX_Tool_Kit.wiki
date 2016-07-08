@@ -93,9 +93,12 @@ and the last step  add include files to your pch.h file the same as adding inclu
 
 go to your pch.h file and add
 
-`#include "Sprite.h"
+#include "Sprite.h"
+
 #include "TileSheetSprite.h"
+
 #include "FlipBookSprite.h"
-#include "SpriteHelpelrs.h"`
+
+#include "SpriteHelpelrs.h"
 
 if you set everything right the project will compile 
