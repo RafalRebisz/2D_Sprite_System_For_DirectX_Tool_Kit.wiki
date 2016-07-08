@@ -3,13 +3,17 @@ Welcome to the 2D_Sprite_System_For_DirectX_Tool_Kit wiki!
 This page is still under development and the layout may change more information and tutorials will be added soon 
 
 This is a collection of helper classes to write 2d c++ games with DirectX Tool Kit please see 
+
 [DirectXTK](https://github.com/Microsoft/DirectXTK/wiki) 
+
 [Getting Started with directXTK](https://github.com/Microsoft/DirectXTK/wiki/Getting-Started)
+
 [Basic Game Loop](https://github.com/Microsoft/DirectXTK/wiki/The-basic-game-loop)
+
 [Adding DirectXTK](https://github.com/Microsoft/DirectXTK/wiki/Adding-the-DirectX-Tool-Kit)
 
 
-This code doesn't change the way DirectX Toll Kit works so everything you can do with sprites in plain DirectX Toll Kit apply to sprites created by this code
+This code doesn't change or limit the way DirectX Toll Kit Sprites work it's a collection of simple wrapper classes to create/load sprites, tile sheets, and animation. Everything that can be done with sprites in DirectX Toll Kit apply's to sprites created by this code
 
  How to add this code to project:
 
@@ -62,7 +66,10 @@ so right click on your SpriteSystem project and select properties
 2.click on C/C++ 
 
 3.in the window on the right click on Additional Include Directories click on drop down button to the right
- and edit directories this is the "inc" folder of DirectX Tool Kit just as in Adding DirectXTK tutorial [Here](https://github.com/Microsoft/DirectXTK/wiki/Adding-the-DirectX-Tool-Kit)
+ and edit directories this is the "inc" folder of DirectX Tool Kit just as in Adding DirectXTK tutorial 
+
+[Here](https://github.com/Microsoft/DirectXTK/wiki/Adding-the-DirectX-Tool-Kit)
+
 after you set directories click Ok to close window and save changes
 
 now you need to set include directories and references of SpriteSystem  in your Basic Game Loop (Win32Game) project the process is the same 
@@ -75,7 +82,6 @@ When add reference window shows up select SpriteSystem  and click "OK" in bottom
 Visual Studio 2013 right click on your SpriteSystem project select properties
 
 on the left select Common Properties -> References click on AddReference but this time select your SpriteSystem project
-
 
 now you need to set include directories of SpriteSystem in your Basic Game Loop (Win32Game)project
 righ click on Basic Game Loop (Win32Game) and select properties
@@ -91,14 +97,15 @@ after you set directories click Ok to close window and save changes
 
 and the last step  add include files to your pch.h file the same as adding include files in Adding DirectXTK tutorial [Here](https://github.com/Microsoft/DirectXTK/wiki/Adding-the-DirectX-Tool-Kit)
 
-go to your pch.h file and add
+go to your pch.h file and include
 
-#include "Sprite.h"
+"Sprite.h"
 
-#include "TileSheetSprite.h"
+"TileSheetSprite.h"
 
-#include "FlipBookSprite.h"
+"FlipBookSprite.h"
 
-#include "SpriteHelpelrs.h"
+"SpriteHelpelrs.h"
 
-if you set everything right the project will compile 
+if everything was set correctly the project will compile
+
