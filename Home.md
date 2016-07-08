@@ -79,6 +79,7 @@ on the left select Common Properties -> References click on AddReference but thi
 
 now you need to set include directories of SpriteSystem in your Basic Game Loop (Win32Game)project
 righ click on Basic Game Loop (Win32Game) and select properties
+
 1. expand ConfigurationProperties on the left
 
 2.click on C/C++ 
