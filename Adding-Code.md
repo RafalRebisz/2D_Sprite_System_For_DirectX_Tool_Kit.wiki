@@ -52,7 +52,7 @@ In Visual Studio 2013 right click on your SpriteSystem project select properties
 on the left select CommonProperties -> References click on AddReference and select DirectX Tool Kit
 ![Image](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/blob/master/Tutorial%20FIles/projectCreation10.png)
 
-Click Ok button toclose window and save changes
+Click Ok button to close window and save changes
 
 
 Now set include directories in your "SpriteSystem" project
