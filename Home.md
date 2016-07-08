@@ -54,9 +54,13 @@ on the left select Common Properties -> References click on AddReference and sel
 ![Image](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/blob/master/Tutorial%20FIles/projectCreation10.png)
 
 now you need to set include directories of DirectX Tool Kit in your SpriteSystem project
-so righ click on your SpriteSystem project and select properties
+
+so right click on your SpriteSystem project and select properties
+
 1. expand ConfigurationProperties on the left
+
 2.click on C/C++ 
+
 3.in the window on the right click on Additional Include Directories click on drop down button to the right
  and edit directories this is the "inc" folder of DirectX Tool Kit just as in Adding DirectXTK tutorial [Here](https://github.com/Microsoft/DirectXTK/wiki/Adding-the-DirectX-Tool-Kit)
 after you set directories click Ok to close window and save changes
@@ -76,12 +80,13 @@ on the left select Common Properties -> References click on AddReference but thi
 now you need to set include directories of SpriteSystem in your Basic Game Loop (Win32Game)project
 righ click on Basic Game Loop (Win32Game) and select properties
 1. expand ConfigurationProperties on the left
+
 2.click on C/C++ 
+
 3.in the window on the right click on Additional Include Directories click on drop down button to the right
  and edit directories this is the folder where SpriteSystem files are
 
 after you set directories click Ok to close window and save changes
-
 
 and the last step  add include files to your pch.h file the same as adding include files in Adding DirectXTK tutorial [Here](https://github.com/Microsoft/DirectXTK/wiki/Adding-the-DirectX-Tool-Kit)
 
