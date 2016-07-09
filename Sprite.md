@@ -7,7 +7,7 @@ This tutorial assumes you followed [Adding Code](https://github.com/RafalRebisz/
 
 
 
-Navigate to Game.h file and at the bottom of class and in private section add:
+Navigate to Game.h file and at the bottom of class in private section add:
 
 `Microsoft::WRL::ComPtr<ID3D11ShaderResourceView> m_texture;`
 
