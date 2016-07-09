@@ -34,30 +34,20 @@ Load Texture:
 
 In Game.cpp file at the bottom of CreateDevice member function add :
 
-`// Create SpriteBatch
+`m_spriteBatch.reset(new SpriteBatch(m_d3dContext.Get()));`
 
-m_spriteBatch.reset(new SpriteBatch(m_d3dContext.Get()));`
-
-` // Load texture
-
-SpriteLoaders::LoadDDSSprite(m_d3dDevice.Get(), m_texture.ReleaseAndGetAddressOf(), "TestSprite.dds");`
+`SpriteLoaders::LoadDDSSprite(m_d3dDevice.Get(), m_texture.ReleaseAndGetAddressOf(), "TestSprite.dds");`
 
 
 The first method of creating a Sprite:
 
-` // instantiate Sprite object
+`m_basicSprite.reset(new Sprite());`
 
-m_basicSprite.reset(new Sprite());`
-
-` // Create sprite
-
-m_basicSprite->CreateSprite(m_texture,"ID of your sprite"));` 
+`m_basicSprite->CreateSprite(m_texture,"ID of your sprite"));` 
 
 Or you can use the second method instead:
 
-`// instantiate and create sprite
-
-m_basicSprite.reset(new Sprite(m_texture,"ID of your sprite"));`
+`m_basicSprite.reset(new Sprite(m_texture,"ID of your sprite"));`
 
 
 In Game.cpp file in OnDeviceLost member method add
