@@ -223,9 +223,9 @@ Compile and run the code to see the same result but this time tiles are loaded f
 The Tiles File Definition:
 
 NOTE: 
-```c++
-/* The only white space allowed in file, is the white space separating a tile values, this may be updated in future but for now please use white space only to separate the values */
-```
+
+The only white space allowed in file, is the white space separating a tile values, this may be updated in future but for now please use white space only to separate the values
+
 
 The first line in file is the number of tile definitions, both must match if there is more definitions, code is going to load only the ones in range specified by this value and the rest will be discarded, if number is higher than a number of definitions the code will crash.
 
