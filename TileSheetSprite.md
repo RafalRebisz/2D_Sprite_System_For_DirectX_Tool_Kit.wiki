@@ -33,4 +33,50 @@ similar to the above method but creates only one tile
 
 How to use this code:
 
-/** Future content will be added soon **/
+Creating instance and setting texture of TileSheetSprite is the same as with Sprite class, this tutorial is a continuation of Sprite tutorial [Rendering Sprite](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/wiki/Sprite)
+
+
+Navigate to Game.h file and at the bottom of class in private section add:
+
+`std::unique_ptr<TileSheetSprite> m_tileSheetSprite;`
+
+In Game.cpp file at the bottom of CreateDevice member function add : 
+
+`m_tileSheetSprite.reset(new TileSheetSprite());`
+
+`m_tileSheetSprite->CreateSprite(m_texture, "TileSheetSprite");`
+
+Remember that the texture must be loaded first !! We will use the same texture we've loaded for Sprite class to save memory
+
+In Game.cpp file in OnDeviceLost member method add:
+
+`m_tileSheetSprite.reset();`
+
+
+To create a tiles, in Game.cpp file in CreateDevice member function under `m_tileSheetSprite->CreateSprite(m_texture, "TileSheetSprite");` Add:
+
+`m_tileSheetSprite->SliceTileSheet(50,50);` The size of tiles on tile sheet provided in tutorial is 50x50 
+
+
+To render a TileSheetSprite in Game.cpp in Render method add 
+
+`m_tileSheetSprite->Render(m_spriteBatch.get(), SimpleMath::Vector2(300, 50));`
+
+compile and run the code and you will see one tile with number 0 rendered on the right of Sprite
+
+
+To switch to a different tile you can call "SetTileToRender" passing in tile index remember tile indexing starts at 0.
+
+You can also switch frames over the time, to do this in Game.cpp file in CreateDevice member function under `m_tileSheetSprite->SliceTileSheet(50,50);` Add:
+
+`m_tileSheetSprite->SetAnimationSpeed(1.0f);` 1.0 is one second
+
+
+now in  Game.cpp in Update member function under "elapsedTime;" Add:
+
+`m_tileSheetSprite->UpdateAnimation(elapsedTime);`
+
+compile and run the code you should see now the rendered tile switch every second, tile animation will loop automatically you can switch this of by calling `m_tileSheetSprite->SetLoopAnimation(false);`
+
+
+/** Loading tiles from text file will be added soon **/
