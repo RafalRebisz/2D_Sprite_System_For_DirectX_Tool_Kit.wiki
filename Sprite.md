@@ -9,11 +9,11 @@ This tutorial assumes you followed [Adding Code](https://github.com/RafalRebisz/
 
 Navigate to Game.h file and at the bottom of class in private section add:
 
-`Microsoft::WRL::ComPtr<ID3D11ShaderResourceView> m_texture;`
-
-`std::unique_ptr<Sprite> m_basicSprite;`
-
-`std::unique_ptr<DirectX::SpriteBatch> m_spriteBatch;`
+```c++
+Microsoft::WRL::ComPtr<ID3D11ShaderResourceView> m_texture;
+std::unique_ptr<Sprite> m_basicSprite;
+std::unique_ptr<DirectX::SpriteBatch> m_spriteBatch;
+```
 
 To load textures use functions declared in SpriteLoaders namespace in SpriteHelpers.h file, call "LoadDDSSprite" to load direct draw texture, call "LoadPNGSprite" to load .png texture.
 
@@ -34,16 +34,18 @@ Load Texture:
 
 In Game.cpp file at the bottom of CreateDevice member function add :
 
-`m_spriteBatch.reset(new SpriteBatch(m_d3dContext.Get()));`
-
-`SpriteLoaders::LoadDDSSprite(m_d3dDevice.Get(), m_texture.ReleaseAndGetAddressOf(), "TestSprite.dds");`
+```c++
+m_spriteBatch.reset(new SpriteBatch(m_d3dContext.Get()));
+SpriteLoaders::LoadDDSSprite(m_d3dDevice.Get(), m_texture.ReleaseAndGetAddressOf(), "TestSprite.dds");
+```
 
 
 The first method of creating a Sprite:
 
-`m_basicSprite.reset(new Sprite());`
-
-`m_basicSprite->CreateSprite(m_texture,"ID of your sprite"));` 
+```c++
+m_basicSprite.reset(new Sprite());
+m_basicSprite->CreateSprite(m_texture,"ID of your sprite"));
+``` 
 
 Or you can use the second method instead:
 
@@ -52,20 +54,19 @@ Or you can use the second method instead:
 
 In Game.cpp file in OnDeviceLost member method add
 
-`m_texture.Reset();`
-
-`m_basicSprite.reset();`
-
-`m_spriteBatch.reset();`
+```c++
+m_texture.Reset();
+m_basicSprite.reset();
+m_spriteBatch.reset();
+```
 
 
 In Game.cpp in Render member method under " // TODO: Add your rendering code here. " add:
 
-`m_spriteBatch->Begin();`
-
-`m_basicSprite->Render(m_spriteBatch.get(), SimpleMath::Vector2(50, 50));`
-
-`m_spriteBatch->End();`
-
+```c++
+m_spriteBatch->Begin();
+m_basicSprite->Render(m_spriteBatch.get(), SimpleMath::Vector2(50, 50));
+m_spriteBatch->End();
+```
 
 compile and run the program you should see a texture rendered to the screen
