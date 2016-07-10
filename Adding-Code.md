@@ -102,13 +102,12 @@ Adding include files to pch.h file, process is the same as adding include files 
 
 Go to pch.h file and include
 
-"Sprite.h"
-
-"TileSheetSprite.h"
-
-"FlipBookSprite.h"
-
-"SpriteHelpelrs.h"
+```c++
+#include "Sprite.h"
+#include "TileSheetSprite.h"
+#include "FlipBookSprite.h"
+#include "SpriteHelpelrs.h"
+```
 
 If is set correctly the project will compile
 
