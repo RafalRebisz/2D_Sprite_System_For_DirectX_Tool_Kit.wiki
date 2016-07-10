@@ -19,3 +19,5 @@ This code doesn't change or limit the way DirectX Toll Kit Sprites work it's a c
 [Adding Code ](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/wiki/Adding-Code)
 
 [Rendering Sprite ](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/wiki/Sprite)
+
+[TileSheetSprite](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/wiki/TileSheetSprite)
