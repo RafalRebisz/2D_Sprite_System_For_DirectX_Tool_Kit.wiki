@@ -2,7 +2,7 @@ TileSheetSprite Class
 
 This tutorial assumes you followed the [Adding Code](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/wiki/Adding-Code) and  [Sprite ](https://github.com/RafalRebisz/2D_Sprite_System_For_DirectX_Tool_Kit/wiki/Sprite) tutorial
 
-TileSheetSprite this class inherits all data members from Sprite and extends it providing interface to create and render parts "Tiles" of the texture. Tiles are defined as "Tile" structure, it contains data members RECT structure witch represents the desired rectangle "part" of texture to render, cached tile width and height although this can be calculated from the RECT values it is only 8 bytes, witch is a good reason to calculate and cache this when tile is created.
+TileSheetSprite this class inherits all data members from Sprite and extends it providing interface to create and render parts "Tiles" of the texture. Tiles are defined as "Tile" structure, it contains data members such as RECT structure witch represents the desired rectangle "part" of texture to render, cached tile width and height, although this can be calculated from the RECT values it is only 8 bytes, witch is a good reason to calculate and cache this when tile is created.
 
 There are several ways to create tiles 
 
