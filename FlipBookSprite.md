@@ -74,7 +74,9 @@ compile and run the code below the tile sheet sprite you should see FlipBookSpri
 
 The Animation Definition File
 
-Again the first line in file is the number of animations, second line is the separation line and after this line the first animation data is defined. multiple animations data must be separated by "Dummy line" that can contain no white spaces
+NOTE:  The animation definition file cannot contain white spaces
+
+The first line in file is the number of animations, second line is the separation line and after this line the first animation data is defined. multiple animations data must be separated by "Dummy line" that can contain no white spaces
 
 If you open the AnimationDefinition file you will see two animations defined, the first animation is using the "Range" method to specify animation frames as the tiles it uses are inline, however the second animation is made of shuffled tiles and therefore it uses the "Sequence" method to define frames.
 
