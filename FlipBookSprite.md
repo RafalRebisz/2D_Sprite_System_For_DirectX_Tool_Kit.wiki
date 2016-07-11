@@ -114,7 +114,7 @@ now lets look at second animation
 
 **Sequence**    -> the keyword this time is Sequence
 
-**10,12,15,11,13,14;**  -> and the sequence of frames each frame must be separated by colon it cannot contain white spaces and must be terminated by semicolon
+**10,12,15,11,13,14;**  -> the sequence of frames, each frame must be separated by colon, it cannot contain white spaces and must be terminated by semicolon
 
 Go ahead and change the NONE keyword to AnimationOne save text file and run the code you will see animations looping one to another.
 
