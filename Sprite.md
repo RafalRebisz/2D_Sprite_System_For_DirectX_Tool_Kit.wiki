@@ -36,7 +36,7 @@ In Game.cpp file at the bottom of CreateDevice member function add :
 
 ```c++
 m_spriteBatch.reset(new SpriteBatch(m_d3dContext.Get()));
-SpriteLoaders::LoadDDSSprite(m_d3dDevice.Get(), m_texture.ReleaseAndGetAddressOf(), "TestSprite.dds");
+SpriteLoaders::LoadDDSSprite(m_d3dDevice.Get(), m_texture.ReleaseAndGetAddressOf(), L"TestSprite.dds");
 ```
 
 
