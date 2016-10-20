@@ -11,7 +11,7 @@ There are several ways to create tiles
 Pass in desired tile size and this method will create tiles for you, the tile sheet size must be a power of two and care must be taken as Texture must be divisible by tile size, that is texture width must be divisible by tile width, and texture height must be divisible by tile height.
 
 ```c++
-virtual void SliceTileSheet(unsigned int tileSizeX, unsigned int tileSizeY);
+virtual void SliceTileSheetSprite(unsigned int tileSizeX, unsigned int tileSizeY);
 ```
 
 Here is the overloaded version it does exactly the same thing, however it allows to specify number of elements to create, again care must be taken as tiles must be in range of texture
