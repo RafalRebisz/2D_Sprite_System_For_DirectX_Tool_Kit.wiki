@@ -30,7 +30,7 @@ In Game.cpp file in CreateDevice method add
 m_flipBookSprite->CreateSprite(m_texture, "FlipBookSprite");
 
 // I will slice entire sheet for this tutorial
-m_flipBookSprite->SliceTileSheet(50, 50);
+m_flipBookSprite->SliceTileSheetSprite(50, 50);
 ```
 
 
@@ -50,7 +50,7 @@ please download and place Animation Definition [FILE](https://github.com/RafalRe
 
 Navigate to Game.cpp an in CreateDevice below this code 
 ```c++
-m_flipBookSprite->SliceTileSheet(50, 50);
+m_flipBookSprite->SliceTileSheetSprite(50, 50);
 ```
 
 add following:
