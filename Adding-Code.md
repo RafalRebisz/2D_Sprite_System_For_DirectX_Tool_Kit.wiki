@@ -100,13 +100,21 @@ Last Step:
 
 Adding include files to pch.h file, process is the same as adding include files in Adding DirectXTK tutorial 
 
-Go to pch.h file and include
+Go to pch.h file and include files listed below. 
+NOTE: the include directives must be i exact order as listed below this is because they depend on each other 
 
 ```c++
+#include <string>
+#include <vector>
+#include <fstream>
+#include <unordered_map>
+
+#include "SpriteHelpelrs.h"
 #include "Sprite.h"
 #include "TileSheetSprite.h"
 #include "FlipBookSprite.h"
-#include "SpriteHelpelrs.h"
+#include "GridTileMapTile.h"
+#include "GridTileMap.h"
 ```
 
 If is set correctly the project will compile
